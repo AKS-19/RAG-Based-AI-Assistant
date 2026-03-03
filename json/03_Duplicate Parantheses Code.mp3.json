@@ -1,0 +1,26 @@
+{
+  "chunks": [
+    {
+      "number": "03",
+      "title": "Duplicate Parantheses Code.mp3",
+      "start": 0.0,
+      "end": 4.0,
+      "text": " I can remove this condition directly because I have been told in a question that my string is already a valid string."
+    },
+    {
+      "number": "03",
+      "title": "Duplicate Parantheses Code.mp3",
+      "start": 4.0,
+      "end": 8.0,
+      "text": " So here in the y-look, I will do pop, stack, element, pop and I will do count plus plus."
+    },
+    {
+      "number": "03",
+      "title": "Duplicate Parantheses Code.mp3",
+      "start": 8.0,
+      "end": 10.0,
+      "text": " So all the operators will be in the middle of a pair."
+    }
+  ],
+  "text": " I can remove this condition directly because I have been told in a question that my string is already a valid string. So here in the y-look, I will do pop, stack, element, pop and I will do count plus plus. So all the operators will be in the middle of a pair."
+}

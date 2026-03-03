@@ -1,0 +1,27 @@
+I'm here to help you with your Differential Equations (DSA) course.
+
+Let's break down these subtitle chunks into their respective videos:
+
+1. [title: Duplicate Parantheses Code.mp3, number: 03, start: 4.0, end: 8.0, text: "So here in the y-look, I will do pop, stack, element, pop and I will do count plus plus."]
+   - Video title: Duplicate Parentheses Code
+   - Number of video: 3 (as per the number provided)
+   - Start time: 4 seconds
+   - End time: 8 seconds
+
+2. [title: Introduction to Queues.mp3, number: 02, start: 6.0, end: 8.0, text: "We also give it a DQ name."]
+   - Video title: Introduction to Queues
+   - Number of video: 2 (as per the number provided)
+   - Start time: 6 seconds
+   - End time: 8 seconds
+
+3. [title: Deque in JCF.mp3, number: 01, start: 3.72, end: 6.12, text: "But because I used the interface Q, I was using Q there."]
+   - Video title: Deque in Java Collections Framework (JCF)
+   - Number of video: 1 (as per the number provided)
+   - Start time: 3.72 seconds
+   - End time: 6.12 seconds
+
+To address your question, here are some suggestions:
+
+- If a user asks about "where is y-look?", you can direct them to look up the title of the video "Duplicate Parentheses Code" in the course materials.
+- You could also mention that this particular question relates to the video "Introduction to Queues".
+- For unrelated questions, you would say something like: "Sorry, I'm here to help with DSA-related questions only. If you have a different question, feel free to ask!"

@@ -1,0 +1,6 @@
+I am teaching DSA. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"Duplicate Parantheses Code.mp3","number":"03","start":4.0,"end":8.0,"text":" So here in the y-look, I will do pop, stack, element, pop and I will do count plus plus."},{"title":"Introduction to Queues.mp3","number":"02","start":6.0,"end":8.0,"text":" We also give it a DQ name."},{"title":"Deque in JCF.mp3","number":"01","start":3.72,"end":6.12,"text":" But because I used the interface Q, I was using Q there."}]
+---------------------------------
+"where is y-look?"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course

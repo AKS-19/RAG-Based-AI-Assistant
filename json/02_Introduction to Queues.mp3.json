@@ -1,0 +1,40 @@
+{
+  "chunks": [
+    {
+      "number": "02",
+      "title": "Introduction to Queues.mp3",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " This is our front. Front means our start element."
+    },
+    {
+      "number": "02",
+      "title": "Introduction to Queues.mp3",
+      "start": 2.0,
+      "end": 4.0,
+      "text": " Now the second operation which we will study is our remove operation."
+    },
+    {
+      "number": "02",
+      "title": "Introduction to Queues.mp3",
+      "start": 4.0,
+      "end": 6.0,
+      "text": " Remove operation is used to remove the elements from our queue."
+    },
+    {
+      "number": "02",
+      "title": "Introduction to Queues.mp3",
+      "start": 6.0,
+      "end": 8.0,
+      "text": " We also give it a DQ name."
+    },
+    {
+      "number": "02",
+      "title": "Introduction to Queues.mp3",
+      "start": 8.0,
+      "end": 10.0,
+      "text": " Why remove anything from the queue?"
+    }
+  ],
+  "text": " This is our front. Front means our start element. Now the second operation which we will study is our remove operation. Remove operation is used to remove the elements from our queue. We also give it a DQ name. Why remove anything from the queue?"
+}
